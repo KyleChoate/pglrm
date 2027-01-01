@@ -1,7 +1,53 @@
+
 [project]
 site_name = "pglrm"
-site_description = "Dcoumentations page for Theosis Rex (T-Rex) project"
+site_description = "Documentation for Theosis Rex (T-Rex) project"
 site_author = "Kyle Choate"
 docs_dir = "docs"
 site_dir = "site"
 site_url = "https://kylechoate.github.io/pglrm/"
+nav = [
+  { "Home" = [
+    { "Home" = "home.md" },
+    { "GitHub Repo" = "https://github.com/KyleChoate/pglrm" },
+  ]},
+  { "The IFLA Library Reference Model" = [
+    { "Overview" = "ifla-lrm/overview.md" },
+    { "The Model" = [
+      "ifla-lrm/the_model/user_tasks.md",
+      "ifla-lrm/the_model/entities.md",
+    ]},
+    { "Model Elements in Detail" = [
+      { "Types of Entities" = [
+        "ifla-lrm/entities/res.md",
+        "ifla-lrm/entities/work.md",
+        "ifla-lrm/entities/expression.md",
+        "ifla-lrm/entities/manifestation.md",
+        "ifla-lrm/entities/item.md",
+        "ifla-lrm/entities/agent.md",
+        "ifla-lrm/entities/person.md",
+        "ifla-lrm/entities/collective_agent.md",
+        "ifla-lrm/entities/nomen.md",
+        "ifla-lrm/entities/time-span.md",
+      ]},
+      { "Types of Attributes" = [
+        "ifla-lrm/attributes/tmp.md",
+      ]},
+      { "Types of Relationships" = [
+        "ifla-lrm/relationships/tmp.md",
+      ]},
+    ]},
+    { "Resources" = [
+      "ifla-lrm/resources/references.md",
+    ]},
+  ]},
+]
+
+[project.theme]
+features = [
+    "navigation.tabs",
+    "navigation.sections",
+    "navigation.indexes",
+    "content.code.copy",
+    "toc.follow",
+]
