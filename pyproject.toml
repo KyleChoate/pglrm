@@ -15,7 +15,6 @@ dependencies = [
 docs = [
     "zensical",
 ]
-
 dev = [
     "pytest>=8.0",
     "ruff>=0.9",
