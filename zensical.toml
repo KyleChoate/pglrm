@@ -1,0 +1,6 @@
+[project]
+site_name = "Theosis Rex"
+site_description = "Dcoumentations page for Theosis Rex (T-Rex) project"
+site_author = "Kyle Choate"
+docs_dir = "docs"
+site_dir = "site"
