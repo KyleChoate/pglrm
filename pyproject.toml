@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pglrm"
 version = "0.1.0"
-description = "A Python implementation of IFLA Library Reference Model"
+description = "A PostgreSQL implementation of IFLA Library Reference Model"
 requires-python = ">=3.11"
 dependencies = [
     "psycopg[binary]>=3.2",
