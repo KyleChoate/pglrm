@@ -12,9 +12,13 @@ dependencies = [
 ]
 
 [dependency-groups]
+docs = [
+    "zensical",
+]
+
 dev = [
     "pytest>=8.0",
     "ruff>=0.9",
     "mypy>=1.0",
-    "zensical",
+    {include-group = "docs"}
 ]
