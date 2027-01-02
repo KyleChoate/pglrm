@@ -28,6 +28,7 @@ nav = [
         "ifla-lrm/entities/person.md",
         "ifla-lrm/entities/collective_agent.md",
         "ifla-lrm/entities/nomen.md",
+        "ifla-lrm/entities/place.md",
         "ifla-lrm/entities/time-span.md",
       ]},
       { "Types of Attributes" = [
@@ -39,8 +40,14 @@ nav = [
     ]},
     { "Resources" = [
       "ifla-lrm/resources/references.md",
+      "ifla-lrm/resources/er_diagrams.md",
+      "ifla-lrm/resources/supplementary_materials.md",
     ]},
   ]},
+]
+
+extra_css = [
+  "stylesheets/extra.css",
 ]
 
 [project.theme]
@@ -51,3 +58,6 @@ features = [
     "content.code.copy",
     "toc.follow",
 ]
+
+[[project.markdown_extensions.zensical.extensions.preview.configurations]]
+targets.include = ["*"]

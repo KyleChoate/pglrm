@@ -13,7 +13,7 @@ Constraints may operate between different entities. In general, other than those
 
 ## The Entity Hierarchy
 
-All other entities in LRM are subclasses of *Res*, either directly or indirectly. Its eight direct subclasses are **Work, Expression, Manifestation, Item, Agent, Nomen, Place,** and **Time-span**. Agent has two subclasses of its own: **Person** and **Collective Agent**. See Figure 2 for how the entities relate. 
+All other entities in LRM are subclasses of **Res**, either directly or indirectly. Its eight direct subclasses are [**Work**](../entities/work.md), [**Expression**](../entities/expression.md), [**Manifestation**](../entities/manifestation.md), [**Item**](../entities/item.md), [**Agent**](../entities/agent.md), [**Nomen**](../entities/nomen.md), [**Place**](../entities/place.md), and [**Time-span**](../entities/time-span.md). Agent has two subclasses of its own: [**Person**](../entities/person.md) and [**Collective Agent**](../entities/collective_agent.md). See Figure 2 for how the entities relate. 
 
 Since all entities fall under *Res*, the superclass provides a common starting point for describing and relating any object or concept within the bibliographic universe, regardless of its type. *Res* is considered "Top Level", while its subclasses are called "Second Level", and *Agent's* subclasses are "Third Level".
 
