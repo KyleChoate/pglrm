@@ -1,0 +1,5 @@
+.md-typeset a[data-preview]::after,
+[data-preview]::after {
+  display: none;
+  content: none;
+}

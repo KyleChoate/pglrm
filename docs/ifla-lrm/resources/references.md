@@ -1,5 +1,7 @@
 # References
 
+## IFLA Library Reference Model
+
 This document is based on the following publication:
 
 Riva, Pat, Patrick Le Boeuf, and Maja Žumer. *IFLA Library Reference Model: A Conceptual Model for Bibliographic Information*. Consolidation Editorial Group of the IFLA FRBR Review Group. August 2017. As amended and corrected through December 2021. Issued July 2024.
